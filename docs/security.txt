@@ -1,0 +1,23 @@
+NovaPay Security
+
+Encryption:
+All data is encrypted using TLS 1.3 in transit and AES-256 at rest.
+
+Two-Factor Authentication:
+NovaPay requires 2FA for all accounts. Supported methods:
+- SMS verification codes.
+- Authenticator apps such as Google Authenticator or Authy.
+- Hardware security keys compatible with FIDO2.
+
+Password Policy:
+- Minimum 12 characters with uppercase, lowercase, digit, and special character.
+- Passwords expire every 90 days.
+- Account locks for 30 minutes after 5 consecutive failed login attempts.
+
+Fraud Detection:
+NovaPay monitors transactions in real time. Suspicious activity triggers include:
+- Multiple rapid transactions in a short timeframe.
+- Transactions from geographically inconsistent locations.
+- Large transfers deviating from normal account behavior.
+
+When fraud is suspected, the account is placed on a temporary hold and the user is contacted via email and phone. Users have 48 hours to verify their identity.

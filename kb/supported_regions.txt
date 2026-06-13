@@ -1,0 +1,29 @@
+NovaPay Supported Regions and Currencies
+
+Supported Countries:
+NovaPay is currently available in 42 countries across the following regions:
+
+North America: United States, Canada, Mexico
+Europe: United Kingdom, Germany, France, Spain, Italy, Netherlands, Sweden, Norway, Denmark, Finland, Ireland, Portugal, Belgium, Austria, Switzerland
+Asia-Pacific: Australia, New Zealand, Japan, South Korea, Singapore, Hong Kong, India, Malaysia, Philippines, Indonesia, Thailand
+South America: Brazil, Argentina, Chile, Colombia
+Middle East and Africa: United Arab Emirates, Saudi Arabia, South Africa, Nigeria, Kenya, Israel
+
+Supported Currencies:
+NovaPay supports 25 currencies for wallet balances and transfers:
+USD, EUR, GBP, CAD, AUD, JPY, KRW, SGD, HKD, INR, MYR, PHP, IDR, THB, BRL, ARS, CLP, COP, AED, SAR, ZAR, NGN, KES, ILS, CHF
+
+Currency Conversion:
+Currency conversions use mid-market exchange rates updated every 60 seconds during market hours. A conversion fee applies (see Pricing for fee details). Conversions are instant for all supported currency pairs.
+
+Regional Restrictions:
+- Users in India cannot hold more than 3 foreign currency wallets due to local regulations
+- Nigerian accounts require additional identity verification (National ID or BVN)
+- Transfers to and from Argentina are limited to $2,000 USD equivalent per month due to capital controls
+- Users in the UAE must provide Emirates ID for transactions above AED 10,000
+
+Unsupported Regions:
+NovaPay does not currently operate in: Russia, Belarus, Iran, North Korea, Cuba, Syria, Venezuela, or Myanmar. Accounts cannot be created from these regions and transfers to recipients in these countries are blocked.
+
+Upcoming Expansion:
+NovaPay plans to launch in Taiwan, Vietnam, and Egypt in Q3 2025. Users in these regions can join the waitlist at novapay.com/waitlist.

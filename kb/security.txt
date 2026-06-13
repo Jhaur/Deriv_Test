@@ -1,0 +1,33 @@
+NovaPay Security and Account Protection
+
+Encryption:
+All data transmitted between your device and NovaPay servers is encrypted using TLS 1.3. Stored sensitive data including payment credentials and personal information is encrypted at rest using AES-256 encryption.
+
+Two-Factor Authentication (2FA):
+NovaPay requires two-factor authentication for all accounts. Supported 2FA methods include:
+- SMS verification codes
+- Authenticator apps (Google Authenticator, Authy, Microsoft Authenticator)
+- Hardware security keys (YubiKey and similar FIDO2-compatible devices)
+
+Users can enable or change their 2FA method from Settings > Security > Two-Factor Authentication.
+
+Login Alerts:
+NovaPay sends real-time notifications for every login attempt. If a login occurs from an unrecognized device or location, the account is temporarily locked and the user must verify their identity through email confirmation.
+
+Fraud Detection:
+NovaPay uses automated fraud detection systems that monitor transactions in real time. Suspicious activity triggers include:
+- Multiple rapid transactions in a short timeframe
+- Transactions from geographically inconsistent locations
+- Sudden large transfers that deviate from normal account behavior
+- Repeated failed login attempts
+
+When fraud is suspected, the account is placed on a temporary hold and the user is contacted via their registered email and phone number. Users have 48 hours to verify their identity before the hold is escalated to a manual review.
+
+Password Requirements:
+- Minimum 12 characters
+- Must include at least one uppercase letter, one lowercase letter, one digit, and one special character
+- Passwords expire every 90 days and cannot be reused within 12 cycles
+- Account locks after 5 consecutive failed password attempts for 30 minutes
+
+Data Retention:
+NovaPay retains transaction records for 7 years in compliance with financial regulations. Personal data is retained for 3 years after account closure unless a longer retention period is required by law.

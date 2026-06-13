@@ -1,0 +1,33 @@
+NovaPay Refund Policy
+
+Eligibility for Refunds:
+Refund requests are accepted under the following conditions:
+- Duplicate transactions caused by system errors
+- Unauthorized transactions reported within 30 days of occurrence
+- Failed transfers where funds were debited but not received by the recipient
+- Merchant disputes where goods or services were not delivered as described
+
+Refund Timelines:
+- Domestic transfer refunds are processed within 3-5 business days
+- International transfer refunds are processed within 7-10 business days
+- Merchant dispute refunds may take up to 30 business days depending on investigation outcomes
+
+How to Request a Refund:
+1. Log in to your NovaPay account
+2. Navigate to Transaction History
+3. Select the transaction in question
+4. Click "Request Refund" and fill in the required details
+5. Submit the form and await confirmation via email
+
+Non-Refundable Scenarios:
+- Transactions older than 90 days
+- Transfers sent to the correct recipient where the sender made an input error (e.g., wrong amount)
+- Subscription fees that have already been consumed within the billing period
+- Currency conversion fees on completed international transfers
+- Promotional credits or bonus funds
+
+Partial Refunds:
+In some cases, NovaPay may issue a partial refund. This applies when only a portion of the original transaction is disputed or when fees have already been incurred on part of the transfer.
+
+Refund Destination:
+All refunds are credited back to the original NovaPay wallet balance. Refunds cannot be directed to external bank accounts. If the account has been closed, a check will be mailed to the address on file within 14 business days.

@@ -1,0 +1,34 @@
+NovaPay Pricing and Plans
+
+NovaPay offers three subscription tiers.
+
+Free Plan:
+- No monthly fee.
+- Up to 10 transactions per month.
+- Maximum transfer amount of $500 per transaction.
+- Basic email support with 48-hour response time.
+
+Pro Plan:
+- Costs $9.99 per month.
+- Unlimited transactions.
+- Maximum transfer amount of $5,000 per transaction.
+- Priority email support with 12-hour response time.
+- Multi-currency wallet support for up to 5 currencies.
+
+Business Plan:
+- Costs $29.99 per month.
+- Unlimited transactions.
+- Maximum transfer amount of $50,000 per transaction.
+- Dedicated account manager and 24/7 phone support.
+- Multi-currency wallet support for up to 20 currencies.
+- API access for third-party integration.
+
+Fee Structure:
+- All plans include zero fees on domestic transfers.
+- International transfers incur a 1.5% conversion fee on Free and Pro plans.
+- Business plan users pay a reduced 0.8% fee on international transfers.
+
+Plan Changes:
+- Upgrades take effect immediately.
+- Downgrades take effect at the start of the next billing cycle.
+- There is no contract or cancellation fee for any plan.

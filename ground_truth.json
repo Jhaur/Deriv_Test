@@ -1,0 +1,65 @@
+[
+  {
+    "question": "How much does the Pro plan cost?",
+    "expected_keywords": ["9.99"],
+    "expected_source": "pricing.txt",
+    "expected_confidence": "answered_from_docs",
+    "description": "Should retrieve Pro plan pricing"
+  },
+  {
+    "question": "What is the fee for international transfers on the Business plan?",
+    "expected_keywords": ["0.8%"],
+    "expected_source": "pricing.txt",
+    "expected_confidence": "answered_from_docs",
+    "description": "Should find reduced Business plan international fee"
+  },
+  {
+    "question": "How long does a domestic refund take to process?",
+    "expected_keywords": ["3-5"],
+    "expected_source": "refund_policy.txt",
+    "expected_confidence": "answered_from_docs",
+    "description": "Should retrieve domestic refund timeline"
+  },
+  {
+    "question": "Are transactions older than 90 days eligible for refund?",
+    "expected_keywords": ["90"],
+    "expected_source": "refund_policy.txt",
+    "expected_confidence": "answered_from_docs",
+    "description": "Should find the 90-day non-refundable rule"
+  },
+  {
+    "question": "What happens if I enter my password wrong 5 times?",
+    "expected_keywords": ["lock", "30"],
+    "expected_source": "security.txt",
+    "expected_confidence": "answered_from_docs",
+    "description": "Should find the account lock policy"
+  },
+  {
+    "question": "What 2FA methods are available?",
+    "expected_keywords": ["sms", "authenticator"],
+    "expected_source": "security.txt",
+    "expected_confidence": "answered_from_docs",
+    "description": "Should list supported two-factor authentication methods"
+  },
+  {
+    "question": "Where do refunds go?",
+    "expected_keywords": ["wallet"],
+    "expected_source": "refund_policy.txt",
+    "expected_confidence": "answered_from_docs",
+    "description": "Should explain refunds go back to wallet balance"
+  },
+  {
+    "question": "What is the maximum transfer for the Free plan?",
+    "expected_keywords": ["500"],
+    "expected_source": "pricing.txt",
+    "expected_confidence": "answered_from_docs",
+    "description": "Should find $500 limit on Free plan"
+  },
+  {
+    "question": "What encryption does NovaPay use?",
+    "expected_keywords": ["aes-256"],
+    "expected_source": "security.txt",
+    "expected_confidence": "answered_from_docs",
+    "description": "Should find AES-256 encryption detail"
+  }
+]
